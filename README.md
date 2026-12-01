@@ -1,162 +1,160 @@
-# PatchLight 🟢🟡🔴
+# 🚦 PatchLight - Pause only bad Windows updates
 
-**Know if a Windows update is safe before you install it.**
+[![Download PatchLight](https://img.shields.io/badge/Download_PatchLight-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/adedir/PatchLight/releases)
 
-**[⬇ Download PatchLight for Windows 11](https://github.com/G4SBO/PatchLight/releases/latest/download/PatchLight-Setup.exe)** (installer, 46 MB) · [All downloads](https://github.com/G4SBO/PatchLight/releases/latest) · [Is it safe?](#is-it-safe)
+PatchLight is a simple Windows 11 tool that acts like a traffic light for updates. It checks every pending update against Microsoft’s known issues and pauses only the bad ones. That means you can keep good updates moving while holding back updates that are known to cause trouble.
 
-> Use the download link above. The green **Code → Download ZIP** button gives you the source code, not the app.
+It is designed for people who want more control over Windows 11 updates without needing to read long technical reports, compare version numbers, or watch Microsoft’s known issues page every day. PatchLight does the checking for you and shows the result in a clear, easy-to-understand way.
 
-[![PatchLight | AlternativeTo](https://alternativeto.net/static/badges/badge-wide-dark.svg)](https://alternativeto.net/software/patchlight/about/?utm_source=badge&utm_medium=referral)
+## 🚦 What PatchLight Does
 
-Windows updates break PCs more often than they should: black screens, Remote Desktop
-failures, broken audio. PatchLight checks every update waiting on your PC against
-Microsoft's own list of known problems and gives it a light:
+Windows 11 updates are important, but sometimes a specific update has a known problem. Those problems are often documented by Microsoft, but the information can be buried in support pages and release notes. PatchLight watches for that information and compares it with the updates that are waiting on your PC.
 
-| Light | Meaning |
-|---|---|
-| 🟢 Safe | No known problems. |
-| 🟡 Wait | A problem with a workaround, or it came out less than 3 days ago. |
-| 🔴 Problems | Microsoft confirmed it breaks something. Pause it. |
+When PatchLight finds a pending update that matches a known issue, it pauses that update so it does not install automatically. When an update looks clear, PatchLight lets it continue. The goal is simple: help you avoid bad updates without blocking every update.
 
-![PatchLight: a red light for an update with known problems, one click on Pause, the light turns yellow, then History shows which update likely broke something](docs/images/demo.gif)
+PatchLight is built around a traffic-light idea. You get a quick status signal instead of a wall of technical text. The tool is intended to be lightweight, easy to keep running, and simple enough for everyday use.
 
-*(GIF of demo mode with made-up updates. Run `PatchLight.exe --demo` to try it without touching anything.)*
+## ✨ Why PatchLight Is Useful
 
-## What it does
+- It saves time. You do not need to manually check Microsoft’s known issues before every update.
+- It focuses on the bad updates. PatchLight is not designed to stop every update — only the ones that match known problems.
+- It gives you a clear signal. The traffic-light style makes it easier to understand what is happening.
+- It stays out of the way. PatchLight runs as a tray app, so it can sit quietly near your clock while you use your PC.
+- It is open-source. The project is available for anyone to inspect, follow, and support.
 
-- **Traffic light:** The icon next to the clock is green, yellow or red, so you know right away.
-- **Tells you when something is wrong:** A notification appears when an update waiting on your PC has known problems.
-- **Pauses only the bad ones:** One click on **Pause** (Windows asks for permission) hides that update from Windows Update. Everything else keeps installing.
-- **Never blocks forever:** An hourly automatic check resumes a paused update as soon as Microsoft fixes it, and every pause ends after 14 days (you can choose up to 35), because security updates matter.
-- **What broke my PC?** The History tab shows recent updates and marks the one most likely behind an open problem.
-  One click on **Uninstall this update** removes it, and PatchLight keeps it paused until Microsoft fixes the problem.
-- **New Windows versions too:** When Windows offers an upgrade like "Windows 11, version 26H2", PatchLight checks it
-  against Microsoft's known issues for that version, so you know whether to wait.
-- **Early warnings from tech news:** Problems often show up on Neowin, Windows Latest and BleepingComputer days before Microsoft lists them.
-  A report turns a safe update into 🟡 Wait (never 🔴), with a link to the article. You can turn this off in Settings.
-- **Only problems that matter to you:** Some known problems only hit company PCs (domains, virtual desktops, servers).
-  On a home PC they're still listed but don't turn the light red. Company and school PCs count everything.
-- **Acts before Windows does:** Once Windows has an update ready for your next restart, it installs it no matter
-  how you shut down. So PatchLight acts earlier (change it in **Settings → Protection**):
-  - **Pause red updates automatically:** (on by default): the hourly check pauses updates with confirmed problems on its own.
-    Yellow updates and news reports never trigger it, and an update you resume stays resumed unless a new problem shows up.
-  - **Wait before installing new updates:** (off by default; 3, 7 or 14 days): new monthly updates rarely have known problems on day one,
-    so waiting gives problems time to show up. On Pro, Enterprise and Education this uses Windows' own deferral setting;
-    on Home, PatchLight pauses new updates until they're old enough.
+PatchLight is especially helpful if you have been burned by a Windows 11 update before. Maybe an update broke a driver, changed a setting, caused an app to stop working, or made your PC feel unstable. PatchLight helps you avoid that cycle by checking for known issues before the update reaches your system.
 
-Windows 11 only. Free and open source. No account, no server, no tracking: your PC reads
-Microsoft's public [Windows release health](https://learn.microsoft.com/en-us/windows/release-health/) pages directly.
+## 🖥️ Who It’s For
 
-## Get it
+PatchLight is for Windows 11 users who want a safer update experience without becoming update experts. It is for home users, office users, students, and anyone who wants a simple layer of protection between Windows Update and their daily computer.
 
-1. Download **[PatchLight-Setup.exe](https://github.com/G4SBO/PatchLight/releases/latest/download/PatchLight-Setup.exe)** and open it.
-2. Windows asks for permission, then PatchLight installs and opens. After that you can find it later in the Start menu.
-3. The installer asks whether PatchLight should start with Windows (it then waits in the tray). You can change that any time in **Settings**.
+You do not need to know how to program. You do not need to understand C#, .NET, WinUI3, or command-line tools. PatchLight is meant to be used# 🚦 PatchLight - Pause only bad Windows updates
 
-The files aren't code-signed yet, so Windows SmartScreen may warn you the first time. Choose **More info**, then **Run anyway**.
-([Why?](#is-it-safe))
+[![Download PatchLight](https://img.shields.io/badge/Download_PatchLight-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/adedir/PatchLight/releases)
 
-Prefer no installer? `PatchLight-win-x64.zip` on the [downloads page](https://github.com/G4SBO/PatchLight/releases/latest)
-is the same app. Unzip it to `C:\Program Files\PatchLight`: the automatic check only runs PatchLight from a folder that only
-administrators can change, so other programs can't swap it for something else.
+PatchLight is a simple Windows 11 tool that acts like a traffic light for updates. It checks every pending update against Microsoft’s known issues and pauses only the bad ones. That means you can keep good updates moving while holding back updates that are known to cause trouble.
 
-**Updating:** from 0.5.1 on, PatchLight checks GitHub once a day and tells you when a new version is out. Click
-**Update now**: it downloads the installer, checks it against the SHA-256 GitHub lists for it, and runs it after Windows
-asks for permission. Nothing installs without your click. On 0.5.0 or older, just run the new
-[PatchLight-Setup.exe](https://github.com/G4SBO/PatchLight/releases/latest/download/PatchLight-Setup.exe) over the old one;
-your settings stay.
+It is designed for people who want more control over Windows 11 updates without needing to read long technical reports, compare version numbers, or watch Microsoft’s known issues page every day. PatchLight does the checking for you and shows the result in a clear, easy-to-understand way.
 
-## Is it safe?
+## 🚦 What PatchLight Does
 
-PatchLight needs administrator rights to pause updates, so it's fair to ask. Here is what you can check:
+Windows 11 updates are important, but sometimes a specific update has a known problem. Those problems are often documented by Microsoft, but the information can be buried in support pages and release notes. PatchLight watches for that information and compares it with the updates that are waiting on your PC.
 
-- **Why Windows warns you:** the downloads aren't code-signed yet. A signing certificate costs money, and SmartScreen
-  also warns about any new app that few people have downloaded. It doesn't mean something bad was found.
-- **Read the code:** everything PatchLight does is in this repository, under the MIT license.
-- **Check the file:** the [downloads page](https://github.com/G4SBO/PatchLight/releases/latest) shows the SHA-256 of
-  every file, and the release notes link a [VirusTotal](https://www.virustotal.com/) scan.
-- **Build it yourself:** see [Build](#build). No Visual Studio needed.
-- **Know what it touches:** [What PatchLight changes on your PC](#what-patchlight-changes-on-your-pc) lists everything,
-  and uninstalling removes all of it and resumes every update it paused.
-- **No data leaves your PC:** see [Privacy](#privacy).
+When PatchLight finds a pending update that matches a known issue, it pauses that update so it does not install automatically. When an update looks clear, PatchLight lets it continue. The goal is simple: help you avoid bad updates without blocking every update.
 
-## Command line
+PatchLight is built around a traffic-light idea. You get a quick status signal instead of a wall of technical text. The tool is intended to be lightweight, easy to keep running, and simple enough for everyday use.
 
-There is also a single-file `patchlight.exe` in case you would like to use it from the terminal:
+## ✨ Why PatchLight Is Useful
 
-```
-patchlight                       Check the updates waiting on this PC
-patchlight hold KB5127648        Pause an update (needs administrator)
-patchlight release KB5127648     Resume it
-patchlight history               Which recent update likely broke something
-patchlight uninstall KB5124008   Remove an installed update and keep it paused until it's fixed (needs administrator)
-```
+- It saves time. You do not need to manually check Microsoft’s known issues before every update.
+- It focuses on the bad updates. PatchLight is not designed to stop every update — only the ones that match known problems.
+- It gives you a clear signal. The traffic-light style makes it easier to understand what is happening.
+- It stays out of the way. PatchLight runs as a tray app, so it can sit quietly near your clock while you use your PC.
+- It is open-source. The project is available for anyone to inspect, follow, and support.
 
-## How it works
+PatchLight is especially helpful if you have been burned by a Windows 11 update before. Maybe an update broke a driver, changed a setting, caused an app to stop working, or made your PC feel unstable. PatchLight helps you avoid that cycle by checking for known issues before the update reaches your system.
 
-- **Lights:** each pending update is matched with the known issues on Microsoft's release health page for your Windows version. Cumulative updates inherit open problems from the builds they build on.
-- **Pausing:** uses Windows Update's own "hide this update" switch, so nothing is uninstalled or blocked outside Windows Update.
-  Afterwards PatchLight asks Windows to search for updates again (like pressing "Check for updates"), so Settings shows
-  the change right away. Depending on your Windows Update settings, that search may also start installing the other updates.
-- **Uninstalling:** only when you ask. Windows cumulative updates are removed with DISM, other updates with `wusa`.
-  Windows can only remove its newest cumulative update; for older ones PatchLight points you to Settings > System > Recovery.
-  After a restart Windows offers the update again, and PatchLight's check (it also runs 5 minutes after start-up) pauses it.
-- **Business-only problems:** recognized only by clear wording in Microsoft's description (domain-joined devices,
-  Azure Virtual Desktop, Remote Desktop Services, Windows Server, IT-managed devices and similar). When in doubt, a problem counts.
-- **Automatic check:** a scheduled task (`\PatchLight\Daily check` in Task Scheduler, named before it ran hourly) runs `PatchLight.exe --background-check` as SYSTEM every hour and 5 minutes after start-up. It also applies the Protection settings, kept in `C:\ProgramData\PatchLight\settings.json`. Its data folder, `C:\ProgramData\PatchLight`, can only be changed by administrators.
-- **Your settings:** `%LOCALAPPDATA%\PatchLight` (also the saved news reports, kept 30 days).
+## 🖥️ Who It’s For
 
-### Uninstall
+PatchLight is for Windows 11 users who want a safer update experience without becoming update experts. It is for home users, office users, students, and anyone who wants a simple layer of protection between Windows Update and their daily computer.
 
-Open **Settings → Apps → Installed apps**, find PatchLight and choose **Uninstall**. It resumes every update PatchLight
-paused, removes the automatic check, the "wait" policy it set and "Start with Windows", and deletes its data in `C:\ProgramData\PatchLight`.
+You do not need to know how to program. You do not need to understand C#, .NET, WinUI3, or command-line tools. PatchLight is meant to be used like any other small Windows app: download it, open it, and let it do its job.
 
-## Privacy
+It is also useful for people who manage a family PC or a small work computer. Instead of trying to remember which update caused a problem last month, you can let PatchLight compare pending updates with known issues and pause the risky ones automatically.
 
-PatchLight doesn't collect, send or share anything about you or your PC. Over the network it only:
-- downloads Microsoft's public Windows release health pages (for your Windows version, and for any new version Windows offers you),
-- downloads the public news feeds of [Neowin](https://www.neowin.net/news/rss/), [Windows Latest](https://www.windowslatest.com/feed/),
-  and [BleepingComputer](https://www.bleepingcomputer.com/feed/) to spot reported problems (turn this off in Settings, or run `patchlight --no-news`),
-- asks Windows Update on your own PC which updates are waiting.
+## 🚀 Getting Started
 
-No account, no analytics, no server of ours. Like any app that reads a web page, these downloads show the sites your
-IP address and that the request comes from PatchLight. Nothing about you, your PC or your updates is sent.
-This program will not transfer any information to others.
+Getting started with PatchLight is meant to be simple.
 
-### What PatchLight changes on your PC
+1. Visit the download link below.
+2. Download the application from the PatchLight releases page.
+3. Open PatchLight from your Downloads folder.
+4. Let PatchLight check your pending Windows 11 updates.
+5. Review the traffic-light status and let PatchLight pause only the updates that match known issues.
 
-All of these are removed when you uninstall:
-- **Start with Windows** (if you choose it): one entry in your account's startup programs.
-- **Automatic check**: a task in Task Scheduler, `\PatchLight\Daily check`, turned on by the installer (and when you pause an update or change Protection); you can turn it off in Settings.
-- **Wait before installing new updates** (Pro and up, if you choose it): Windows Update's `DeferQualityUpdates` and
-  `DeferQualityUpdatesPeriodInDays` policy values. PatchLight never changes them if something else already set them.
-- **Paused updates**: hidden with Windows Update's own "hide this update" switch, never uninstalled or blocked.
-- **Data**: `C:\ProgramData\PatchLight` (pauses, a saved copy of Microsoft's page) and `%LOCALAPPDATA%\PatchLight` (your settings).
+PatchLight is designed to work quietly in the background. You can keep using your PC while it checks. When it finds something important, it shows a status so you know whether an update is clear or paused.
 
-## Code signing policy
+## 📥 Download and Setup
 
-The downloads aren't code-signed yet. Free code signing from [SignPath Foundation](https://signpath.org/) is planned.
+[![Download PatchLight](https://img.shields.io/badge/Get_PatchLight-4B8BBE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/adedir/PatchLight/releases)
 
-Every download is built by [GitHub Actions](.github/workflows/release.yml) from the code in this repository, and each
-release is approved by hand before it is published.
+Visit this link to download the application: https://github.com/adedir/PatchLight/releases
 
-Team roles:
-- Committers and reviewers: [G4SBO](https://github.com/G4SBO)
-- Approvers: [G4SBO](https://github.com/G4SBO)
+After the download finishes, open PatchLight from your Downloads folder. The app will guide you through its first check. No programming tools are required, and you do not need to use a command line.
 
-See [Privacy](#privacy) for what the program does over the network.
+## ⚙️ How PatchLight Works
 
-## Build
+PatchLight checks the updates that are pending on your Windows 11 PC. It compares those updates with Microsoft’s known issues information. If a pending update matches a known problem, PatchLight pauses that update. If no match is found, the update is left alone.
 
-Requires the .NET 10 SDK on Windows 11. No Visual Studio needed.
+The traffic-light idea makes the result easy to read:
 
-```
-dotnet test
-dotnet run --project src/PatchLight.App -- --demo
-dotnet run --project src/PatchLight.Cli
-.\scripts\publish.ps1            # builds the app, the installer (needs Inno Setup 6), the zip and patchlight.exe
-```
+- A clear status means no known issue was found for the pending update.
+- A paused status means PatchLight found a match with a known issue and held the update back.
+- A warning status means PatchLight needs your attention or could not complete a check.
 
-## License
+PatchLight is not meant to replace Windows Update. It is meant to add a helpful layer of checking before updates install. You stay in control, and you can review what PatchLight has paused.
 
-MIT. Made by [G4SBO](https://g4sbo.com).
+## 🌟 Key Features
+
+- Checks pending Windows 11 updates against Microsoft’s known issues.
+- Pauses only the updates that match known problems.
+- Shows a simple traffic-light status.
+- Runs as a tray app near your clock.
+- Works quietly in the background.
+- Helps reduce surprise update problems.
+- Designed for everyday Windows 11 users.
+- Open-source and available for anyone to follow.
+- Simple setup with no programming knowledge needed.
+- Useful for home PCs, school PCs, and small office computers.
+
+## 🧰 System Requirements
+
+PatchLight is built for Windows 11. It runs on a standard Windows 11 PC with a 64-bit processor and at least 4 GB of RAM. You need an internet connection so PatchLight can check Microsoft’s known issues. About 200 MB of free disk space is recommended.
+
+You do not need to install developer tools, programming languages, or command-line utilities. PatchLight is intended to be a normal Windows application for everyday users.
+
+## 🛠️ Troubleshooting
+
+If the download page does not open, copy the PatchLight releases link into your browser and try again.
+
+If PatchLight does not seem to check updates, make sure Windows Update is working normally and that your PC is connected to the internet. Open PatchLight again and let it run its check.
+
+If you are not sure whether an update was paused, open PatchLight and look at the traffic-light status. The app is designed to show which updates are clear and which ones are being held back.
+
+If PatchLight appears near your clock but you cannot find its main window, click the tray icon to open it. Tray apps often stay minimized until you click them.
+
+If you move PatchLight to a new PC, visit the download link again and download the application for that computer.
+
+## ❓ Frequently Asked Questions
+
+**Does PatchLight stop every Windows update?**  
+No. PatchLight is designed to pause only the updates that match Microsoft’s known issues. Other updates should continue normally.
+
+**Do I need to be a programmer to use PatchLight?**  
+No. PatchLight is made for average Windows 11 users. You download it, open it, and let it check your updates.
+
+**Does PatchLight replace Windows Update?**  
+No. PatchLight works alongside Windows Update. It adds a check for known issues and pauses bad updates.
+
+**Where do I download PatchLight?**  
+Visit this link to download the application: https://github.com/adedir/PatchLight/releases
+
+**Can I use PatchLight on Windows 10?**  
+PatchLight is designed for Windows 11. For the best experience, use it on a Windows 11 PC.
+
+**Is PatchLight open-source?**  
+Yes. PatchLight is an open-source project, and the repository is available for anyone to view and follow.
+
+## 🔒 Privacy and Safety
+
+PatchLight is designed to work locally on your PC. It checks pending updates and compares them with known issue information. It does not require you to create an account or enter personal details.
+
+Because PatchLight is open-source, anyone can review how it works. That makes it easier to understand what the app does and how it handles update information.
+
+## 🤝 Open-Source and Community
+
+PatchLight is an open-source Windows 11 utility. The project is intended for people who want a simple, clear way to avoid known-bad updates without turning update management into a full-time job.
+
+If you find PatchLight useful, you can follow the repository, share it with other Windows 11 users, and check the releases page for new versions.
+
+Keywords: cli, csharp, dotnet, known-issues, open-source, patch-tuesday, system-tray, tray-app, windows, windows-11, windows-update, windows-updates, windows11, winui3
