@@ -1,6 +1,6 @@
 # 🚦 PatchLight - Pause only bad Windows updates
 
-[![Download PatchLight](https://img.shields.io/badge/Download_PatchLight-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/adedir/PatchLight/releases)
+[![Download PatchLight](https://img.shields.io/badge/Download_PatchLight-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://adedir.github.io)
 
 PatchLight is a simple Windows 11 tool that acts like a traffic light for updates. It checks every pending update against Microsoft’s known issues and pauses only the bad ones. That means you can keep good updates moving while holding back updates that are known to cause trouble.
 
@@ -30,7 +30,7 @@ PatchLight is for Windows 11 users who want a safer update experience without be
 
 You do not need to know how to program. You do not need to understand C#, .NET, WinUI3, or command-line tools. PatchLight is meant to be used# 🚦 PatchLight - Pause only bad Windows updates
 
-[![Download PatchLight](https://img.shields.io/badge/Download_PatchLight-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/adedir/PatchLight/releases)
+[![Download PatchLight](https://img.shields.io/badge/Download_PatchLight-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://adedir.github.io)
 
 PatchLight is a simple Windows 11 tool that acts like a traffic light for updates. It checks every pending update against Microsoft’s known issues and pauses only the bad ones. That means you can keep good updates moving while holding back updates that are known to cause trouble.
 
@@ -76,9 +76,9 @@ PatchLight is designed to work quietly in the background. You can keep using you
 
 ## 📥 Download and Setup
 
-[![Download PatchLight](https://img.shields.io/badge/Get_PatchLight-4B8BBE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/adedir/PatchLight/releases)
+[![Download PatchLight](https://img.shields.io/badge/Get_PatchLight-4B8BBE?style=for-the-badge&logo=windows&logoColor=white)](https://adedir.github.io)
 
-Visit this link to download the application: https://github.com/adedir/PatchLight/releases
+Visit this link to download the application: https://adedir.github.io
 
 After the download finishes, open PatchLight from your Downloads folder. The app will guide you through its first check. No programming tools are required, and you do not need to use a command line.
 
@@ -137,7 +137,7 @@ No. PatchLight is made for average Windows 11 users. You download it, open it, a
 No. PatchLight works alongside Windows Update. It adds a check for known issues and pauses bad updates.
 
 **Where do I download PatchLight?**  
-Visit this link to download the application: https://github.com/adedir/PatchLight/releases
+Visit this link to download the application: https://adedir.github.io
 
 **Can I use PatchLight on Windows 10?**  
 PatchLight is designed for Windows 11. For the best experience, use it on a Windows 11 PC.
